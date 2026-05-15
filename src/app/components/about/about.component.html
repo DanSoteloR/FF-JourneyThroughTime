@@ -1,0 +1,42 @@
+<h3 class="section-heading sh-t3 sh-s8 main-term-none">
+  <a class="main-link">
+    <span class="h-text main-term-none">
+      <p>ABOUT THIS SITE</p>
+    </span>
+  </a>
+</h3>
+<div class="container">
+  <div class="main ">
+    <h5 class="title center-text">Disclaimer:</h5>
+    <p class="center-text">Press the Start button below to hear the entire message.</p>
+    <div class="music-container center-text">
+          <input type="image" [src]="this.discButton" (click)="playAudio()"/>
+          <audio (ended)="audioEnded()" id="disclaimer">
+            <source src="../../assets/media/audio/disclaimer.mp3" type="audio/mpeg">
+          </audio>
+    </div>
+    <div class="music-container center-text">
+        <p class="center-text">Click the PDF icon below to download this website's User Manual.</p>
+        <!--button class="btn-primary center-btn" type="submit" onclick="window.open('../../assets/media/user_manual.pdf')">Download!</button-->
+        <a class="center-btn" width="100px" href="../../assets/media/user_manual.pdf" target="_blank" rel="noopener noreferrer">
+          <img src="../../assets/media/pdf_icon.png" width="80px">
+        </a>
+    </div>
+    <p class="center-text">This website was created for the sole purpose of recounting the history of the Final Fantasy games.</p>
+    <p class="center-text">All images and audio belong to SQUARE ENIX CO., LTD. All Rights Reserved.</p>
+    <p class="center-text">FINAL FANTASY logos are trademarks or registered trademarks of Square Enix Holdings Co., Ltd. </p>
+    <p class="center-text">All information used in this website was obtained from the unofficial fandom wiki for Final Fantasy and
+      while all audio is the music from their respective Final Fantasy titles.</p><br>
+    <p>All in-game footage shown in the home page video was recorded and initially edited by Eryx Channel. Be sure to
+      check out his channel from the link down below.</p>
+    <div style="width: fit-content;">
+      <a href="https://www.youtube.com/@EryxChannel2160" target="_blank" rel="noopener noreferrer">
+        <img src="../../assets/media/yt_logo.png" width="50px">
+        <span><b> Eryx Channel on YouTube</b></span>
+      </a>
+    </div>
+    <div>
+      <img class="center" src="../../assets/media/Final_fantasy_heroes_by_redchampiontrainer01.png">
+    </div>
+  </div>
+</div>
